@@ -20,6 +20,7 @@ I build self-hosted tools, run a Kubernetes homelab, and write firmware for smal
 
 | Project | What it is |
 |---|---|
+| [task-center](https://github.com/DiverOfDark/task-center) | Task manager for the Linux desktop: live graphs, apps, containers and systemd services; a self-updating AppImage (Rust/egui) |
 | [suwa-reader](https://github.com/DiverOfDark/suwa-reader) | Native Android reader for a Suwayomi server: the server's library 1:1, offline downloads, Mihon's reader ([site](https://diverofdark.github.io/suwa-reader/)) (Kotlin) |
 
 ## 🧠 AI tools
